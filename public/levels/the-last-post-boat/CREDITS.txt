@@ -1,0 +1,57 @@
+The Last Post Boat, by Rishav Raj
+
+Made with an AI tool: Claude Code, by Anthropic. It helped write the story and
+puzzles, drew every image as SVG code, and synthesised every sound from sine waves and
+noise. No existing art, music or recordings were used. Everything is released under CC0:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Images:
+  assets/images/barrel-open.svg
+  assets/images/barrel-shut.svg
+  assets/images/cabin-bright.svg
+  assets/images/cabin-dim.svg
+  assets/images/cabin-near.svg
+  assets/images/cabin.svg
+  assets/images/cover.svg
+  assets/images/dash-off.svg
+  assets/images/dash-on.svg
+  assets/images/engine-bright.svg
+  assets/images/engine-dim.svg
+  assets/images/engine.svg
+  assets/images/flywheel-running.svg
+  assets/images/flywheel-still.svg
+  assets/images/fuel-dry.svg
+  assets/images/fuel-full.svg
+  assets/images/gauge-low.svg
+  assets/images/gauge-up.svg
+  assets/images/items/fuel-can.svg
+  assets/images/items/postcard.svg
+  assets/images/landing-near.svg
+  assets/images/landing-sky.svg
+  assets/images/landing.svg
+  assets/images/madhav.svg
+  assets/images/peg-board.svg
+  assets/images/posts.svg
+  assets/images/river-dark.svg
+  assets/images/river-lit.svg
+  assets/images/sacks-can.svg
+  assets/images/sacks-moved.svg
+  assets/images/sacks.svg
+  assets/images/shelf-card.svg
+  assets/images/shelf-empty.svg
+  assets/images/wheelhouse-dusk.svg
+  assets/images/wheelhouse-lit.svg
+  assets/images/wheelhouse-near.svg
+  assets/images/wheelhouse.svg
+
+Sound:
+  assets/audio/barrel.mp3
+  assets/audio/can.mp3
+  assets/audio/crank.mp3
+  assets/audio/engine-run.mp3
+  assets/audio/engine-start.mp3
+  assets/audio/music.mp3
+  assets/audio/pour.mp3
+  assets/audio/river.mp3
+  assets/audio/sack.mp3
+  assets/audio/valve.mp3
